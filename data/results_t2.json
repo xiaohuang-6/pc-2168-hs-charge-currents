@@ -1,0 +1,221 @@
+{
+  "arb_dps": 80,
+  "dunkl_reconciliation": {
+    "I3_r3": -3,
+    "I4_r4": 4,
+    "I5_r5": -5,
+    "I5_sign_check_passed": true,
+    "f3_target_m4pi2": -39.47841760435743,
+    "finite_window_da_I20": [
+      {
+        "M": 10,
+        "M3_times_val": 7.005259203606311,
+        "da_I20_a1": 0.007005259203606311
+      },
+      {
+        "M": 20,
+        "M3_times_val": 7.4553503941259045,
+        "da_I20_a1": 0.000931918799265738
+      },
+      {
+        "M": 40,
+        "M3_times_val": 7.7143976436789945,
+        "da_I20_a1": 0.0001205374631824843
+      },
+      {
+        "M": 80,
+        "M3_times_val": 7.85367331462947,
+        "da_I20_a1": 1.5339205692635684e-05
+      }
+    ],
+    "finite_window_f3_slope": [
+      {
+        "M": 10,
+        "err_from_m4pi2": 3.0684548662778135,
+        "slope": -36.40996273807962
+      },
+      {
+        "M": 20,
+        "err_from_m4pi2": 1.5637650565673238,
+        "slope": -37.91465254779011
+      },
+      {
+        "M": 40,
+        "err_from_m4pi2": 0.7904848598292952,
+        "slope": -38.68793274452814
+      },
+      {
+        "M": 80,
+        "err_from_m4pi2": 0.3975615388219589,
+        "slope": -39.08085606553548
+      },
+      {
+        "M": 160,
+        "err_from_m4pi2": 0.19938275194933863,
+        "slope": -39.279034852408095
+      }
+    ],
+    "reconcile_K2_C3": "3*C3/8",
+    "reconcile_K3_H4_H2": "-2*pi**2*H2/9 - 2*H4/3",
+    "reconcile_K4_C5_C3": "pi**2*C3/8 - 5*C5/8",
+    "smash_to_spin_L4": [
+      {
+        "cf_over_rhs": -1,
+        "cs_over_rhs": 1,
+        "n": 2
+      },
+      {
+        "cf_over_rhs": -1,
+        "cs_over_rhs": 1,
+        "n": 3
+      }
+    ],
+    "translation_cov_arb": [
+      {
+        "max_err_ub": 7.99113843682409e-79,
+        "n": 2
+      },
+      {
+        "max_err_ub": 4.550250746046718e-79,
+        "n": 3
+      },
+      {
+        "max_err_ub": 1.786087483891634e-77,
+        "n": 4
+      }
+    ]
+  },
+  "exact_identities": {
+    "J2_sym_equals_3_8_H3": true,
+    "J3_2cycle_r_checks": [
+      {
+        "exact": "2/3 - pi**2/9",
+        "r": 1
+      },
+      {
+        "exact": "1/24 - pi**2/36",
+        "r": 2
+      },
+      {
+        "exact": "2/243 - pi**2/81",
+        "r": 3
+      },
+      {
+        "exact": "1/384 - pi**2/144",
+        "r": 4
+      },
+      {
+        "exact": "2/1875 - pi**2/225",
+        "r": 5
+      }
+    ],
+    "J3_sym_equals_plus_2_3_H4_plus_2pi2_9_H2": true,
+    "J4_22_cycle_zero_symbolic": true,
+    "J4_2cycle_zero_by_reflection": true,
+    "J4_3cycle_checks": [
+      {
+        "exact": "-45/64 + pi**2/16",
+        "triple": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "exact": "-245/1728 + pi**2/48",
+        "triple": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "exact": "-245/1728 + pi**2/48",
+        "triple": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "exact": "-845/13824 + pi**2/96",
+        "triple": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "exact": "-361/43200 + pi**2/240",
+        "triple": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "exact": "-245/1728 + pi**2/48",
+        "triple": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "J4_5cycle_checks": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        7
+      ],
+      [
+        -2,
+        0,
+        1,
+        5,
+        9
+      ]
+    ],
+    "K3_sym_2cycle_general_r_exact": "2/(3*r^4) - pi^2/(9*r^2)",
+    "K3_sym_4cycle_exact": "-2/3"
+  },
+  "flint_version": "0.9.0",
+  "leading_cycle_abel": [
+    {
+      "coeff": "-3/4",
+      "coeff_float": -0.75,
+      "n": 2
+    },
+    {
+      "coeff": "-4/6",
+      "coeff_float": -0.6666666666666666,
+      "n": 3
+    },
+    {
+      "coeff": "-5/8",
+      "coeff_float": -0.625,
+      "n": 4
+    },
+    {
+      "coeff": "-6/10",
+      "coeff_float": -0.6,
+      "n": 5
+    },
+    {
+      "coeff": "-7/12",
+      "coeff_float": -0.5833333333333334,
+      "n": 6
+    }
+  ],
+  "sympy_version": "1.14.0",
+  "theorem": "T2_dunkl_jacobi_boost_all_n"
+}

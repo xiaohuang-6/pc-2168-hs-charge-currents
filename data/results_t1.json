@@ -1,0 +1,322 @@
+{
+  "arb_corollaries": {
+    "bulk_a_n": [
+      {
+        "a_n_arb": 1.0,
+        "a_n_exact": "1",
+        "n": 1
+      },
+      {
+        "a_n_arb": 0.0,
+        "a_n_exact": "0",
+        "n": 2
+      },
+      {
+        "a_n_arb": -9.869604401089358,
+        "a_n_exact": "-pi**2",
+        "n": 3
+      },
+      {
+        "a_n_arb": 0.0,
+        "a_n_exact": "0",
+        "n": 4
+      },
+      {
+        "a_n_arb": 97.40909103400244,
+        "a_n_exact": "pi**4",
+        "n": 5
+      },
+      {
+        "a_n_arb": 0.0,
+        "a_n_exact": "0",
+        "n": 6
+      },
+      {
+        "a_n_arb": -961.3891935753045,
+        "a_n_exact": "-pi**6",
+        "n": 7
+      },
+      {
+        "a_n_arb": 0.0,
+        "a_n_exact": "0",
+        "n": 8
+      }
+    ],
+    "bulk_b_n_max_ub": 0.0,
+    "corollary_1a_In0": [
+      {
+        "N": 4,
+        "Tr_Theta_n": 0.0,
+        "id_err_ub": 0.0,
+        "max_nonid_ub": 7.2548573887206355e-81,
+        "n": 1
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": -2.966738060847735,
+        "id_err_ub": 1.0633706386167022e-79,
+        "max_nonid_ub": 1.122670949442516e-80,
+        "n": 2
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": 6.588873714519077e-83,
+        "id_err_ub": 3.841740725896238e-80,
+        "max_nonid_ub": 4.324559245463957e-80,
+        "n": 3
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": 3.8033664046510145,
+        "id_err_ub": 2.4837548038519368e-79,
+        "max_nonid_ub": 5.167001306937993e-80,
+        "n": 4
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": 2.56966074866244e-81,
+        "id_err_ub": 1.4800215154103657e-79,
+        "max_nonid_ub": 1.19993422435198e-79,
+        "n": 5
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": -5.198712897434756,
+        "id_err_ub": 6.234895040064091e-79,
+        "max_nonid_ub": 1.4095065340409774e-79,
+        "n": 6
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": -1.449552217194197e-81,
+        "id_err_ub": 3.903774990518008e-79,
+        "max_nonid_ub": 2.714632506839925e-79,
+        "n": 7
+      },
+      {
+        "N": 4,
+        "Tr_Theta_n": 7.143576028399728,
+        "id_err_ub": 1.2193549739958754e-78,
+        "max_nonid_ub": 3.208371956473902e-79,
+        "n": 8
+      }
+    ],
+    "corollary_1b_In1": [
+      {
+        "N": 5,
+        "max_An_err_ub": 0.0,
+        "max_mixed_Kd_ub": 7.2548573887206355e-81,
+        "n": 2,
+        "pure_cycle_counts": {
+          "(2,)": 10
+        }
+      },
+      {
+        "N": 5,
+        "max_An_err_ub": 8.672434325381395e-80,
+        "max_mixed_Kd_ub": 1.122670949442516e-80,
+        "n": 3,
+        "pure_cycle_counts": {
+          "(3,)": 20
+        }
+      },
+      {
+        "N": 5,
+        "max_An_err_ub": 5.4185535487015715e-80,
+        "max_mixed_Kd_ub": 8.121189445936214e-80,
+        "n": 4,
+        "pure_cycle_counts": {
+          "(2,)": 10,
+          "(4,)": 30
+        }
+      },
+      {
+        "N": 5,
+        "max_An_err_ub": 5.431955612011776e-79,
+        "max_mixed_Kd_ub": 1.010510369730455e-79,
+        "n": 5,
+        "pure_cycle_counts": {
+          "(3,)": 20,
+          "(5,)": 24
+        }
+      }
+    ],
+    "corollary_1b_N6_n6": {
+      "max_mixed_Kd": 8.326672684688674e-16,
+      "pure_cycle_counts": {
+        "(2,)": 15,
+        "(4,)": 90,
+        "(6,)": 120
+      }
+    },
+    "corollary_1c_sigma2": [
+      {
+        "N": 4,
+        "n": 2,
+        "sigma2_I_nonscalar_ub": 0.0,
+        "sigma2_Y_nonscalar_ub": 0.0
+      },
+      {
+        "N": 4,
+        "n": 3,
+        "sigma2_I_nonscalar_ub": 7.2548573887206355e-81,
+        "sigma2_Y_nonscalar_ub": 2.335393866415859e-80
+      },
+      {
+        "N": 4,
+        "n": 4,
+        "sigma2_I_nonscalar_ub": 1.122670949442516e-80,
+        "sigma2_Y_nonscalar_ub": 9.329577898863474e-80
+      },
+      {
+        "N": 4,
+        "n": 5,
+        "sigma2_I_nonscalar_ub": 9.437258469726392e-80,
+        "sigma2_Y_nonscalar_ub": 7.073531533325262e-79
+      }
+    ]
+  },
+  "arb_dps": 80,
+  "arb_symbol_theorem": [
+    {
+      "N": 4,
+      "id_err_ub": 2.003017618639259e-80,
+      "max_nonid_ub": 7.2548573887206355e-81,
+      "n": 1,
+      "polychronakos_err_ub": 6.6940424758413476e-80,
+      "trace_approx": 2.0
+    },
+    {
+      "N": 4,
+      "id_err_ub": 2.2567474538334562e-79,
+      "max_nonid_ub": 2.1483821409354412e-80,
+      "n": 2,
+      "polychronakos_err_ub": 4.5092048909457914e-79,
+      "trace_approx": 4.213261939152265
+    },
+    {
+      "N": 4,
+      "id_err_ub": 7.139728520696416e-79,
+      "max_nonid_ub": 6.5901762690300555e-80,
+      "n": 3,
+      "polychronakos_err_ub": 1.5364325474034164e-78,
+      "trace_approx": 6.06704888318985
+    },
+    {
+      "N": 4,
+      "id_err_ub": 2.248497464290198e-78,
+      "max_nonid_ub": 1.9483321531383254e-79,
+      "n": 4,
+      "polychronakos_err_ub": 4.935364568362041e-78,
+      "trace_approx": 11.91839380635827
+    },
+    {
+      "N": 4,
+      "id_err_ub": 6.726897452351105e-78,
+      "max_nonid_ub": 5.971188762974856e-79,
+      "n": 5,
+      "polychronakos_err_ub": 1.5297012250864323e-77,
+      "trace_approx": 21.395612944650725
+    },
+    {
+      "N": 4,
+      "id_err_ub": 1.989223342029494e-77,
+      "max_nonid_ub": 1.9379293552712855e-78,
+      "n": 6,
+      "polychronakos_err_ub": 4.621657297561111e-77,
+      "trace_approx": 39.9653033637086
+    },
+    {
+      "N": 5,
+      "id_err_ub": 2.213861580645689e-80,
+      "max_nonid_ub": 7.2548573887206355e-81,
+      "n": 1,
+      "polychronakos_err_ub": 1.1692528167351823e-79,
+      "trace_approx": 1.1
+    },
+    {
+      "N": 5,
+      "id_err_ub": 3.044939360629883e-79,
+      "max_nonid_ub": 2.1483821409354412e-80,
+      "n": 2,
+      "polychronakos_err_ub": 7.229591394031326e-79,
+      "trace_approx": 3.5540223137332907
+    },
+    {
+      "N": 5,
+      "id_err_ub": 9.725556722257387e-79,
+      "max_nonid_ub": 6.969835742591071e-80,
+      "n": 3,
+      "polychronakos_err_ub": 2.5751968020748557e-78,
+      "trace_approx": 5.180089701254413
+    },
+    {
+      "N": 5,
+      "id_err_ub": 3.0336344364108037e-78,
+      "max_nonid_ub": 2.0757772926567505e-79,
+      "n": 4,
+      "polychronakos_err_ub": 8.534354635508596e-78,
+      "trace_approx": 9.568364228974632
+    },
+    {
+      "N": 5,
+      "id_err_ub": 9.28709020986559e-78,
+      "max_nonid_ub": 6.607703277033442e-79,
+      "n": 5,
+      "polychronakos_err_ub": 2.730797391660493e-77,
+      "trace_approx": 16.52791336590087
+    }
+  ],
+  "flint_version": "0.9.0",
+  "symbolic_proofs": {
+    "XL_rank1_identity_N4": true,
+    "fay_identity_zero": true,
+    "hecke_commutator_checks_N3": true,
+    "symbolic_symbol_theorem": [
+      {
+        "N": 2,
+        "exact_sympy": true,
+        "n": 1,
+        "non_id_nonzero": 1
+      },
+      {
+        "N": 2,
+        "exact_sympy": true,
+        "n": 2,
+        "non_id_nonzero": 1
+      },
+      {
+        "N": 2,
+        "exact_sympy": true,
+        "n": 3,
+        "non_id_nonzero": 1
+      },
+      {
+        "N": 2,
+        "exact_sympy": true,
+        "n": 4,
+        "non_id_nonzero": 1
+      },
+      {
+        "N": 3,
+        "exact_sympy": true,
+        "n": 1,
+        "non_id_nonzero": 3
+      },
+      {
+        "N": 3,
+        "exact_sympy": true,
+        "n": 2,
+        "non_id_nonzero": 5
+      },
+      {
+        "N": 3,
+        "exact_sympy": true,
+        "n": 3,
+        "non_id_nonzero": 5
+      }
+    ]
+  },
+  "sympy_version": "1.14.0",
+  "theorem": "T1_principal_symbol_rational_dunkl"
+}

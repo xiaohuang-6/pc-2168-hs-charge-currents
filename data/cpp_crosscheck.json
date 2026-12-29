@@ -1,0 +1,12 @@
+{
+  "standard": "ISO C++17 (-O2 -Wall -Wextra -Werror)",
+  "t1_symbol_max_rel": 5.0424743155524137e-16,
+  "t2_abel_flux_j3_2cyc_max_err": 1.1629586182948515e-13,
+  "t3_j30_4cyc_continuity_max_err": 6.9388939039072284e-18,
+  "t4_ring_L4_L6_max_rel_comm": 1.6877149960407715e-16,
+  "t4_1magnon_L20_max_err": 7.6383344094210770e-14,
+  "t5_su3_L4_max_rel_comm": 4.6029095862433773e-17,
+  "t5_xxx_L7_j3_rel_comm": 2.5659542657938430e-02,
+  "t5_xxx_L7_q3_rel_comm": 0.0000000000000000e+00,
+  "t5_xxx_L7_q4_rel_comm": 0.0000000000000000e+00
+}

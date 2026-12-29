@@ -1,0 +1,28 @@
+{
+  "file_count": 22,
+  "files": {
+    "LICENSE": "84707eae2308a30b29d0f98e0b93e0fff02f33d761e0b37bf67a7068fb0a5f24",
+    "README.md": "7259962c1e9a886fd94549d3b50da94ab4fcfdd41bd7161232bcb3b69c804b96",
+    "data/audit_report.json": "0535e6ef77cf3b46b4ab27739b248e7477159deea7a66245fae35cf32a9aeb2f",
+    "data/cpp_crosscheck.json": "35f650c87146f5f4e01edc17ed365e4cc364108629386abf81249814ebdad355",
+    "data/results_t1.json": "19cf6525c19942741077b40e824a4b74c7b85ba5131ab51968a401a9e5005eb3",
+    "data/results_t2.json": "33dd3e6876cc888488da55eac90805c847e459e6364cc3cf8f6eff99b516664b",
+    "data/results_t3.json": "562e6fcf2a10617b024a1d6c727c7db4aca6e0eeb8fb4ad1018b0726918e12a1",
+    "data/results_t4.json": "53af619113ef0330ae376b0fa400825878cc6bd229f02242f5afd0b8697ad60b",
+    "data/results_t5.json": "0a907d61958e04a3b2b49cad1428c9315d723df1d7e8df482645568d3fc31bec",
+    "log.md": "f8479b2e6ed48c8925376367ae3d325524bb65c99d334e0fb9c562dbe228bb46",
+    "proof.md": "f06790385a3ca95ded9d3ae2b267379cbdc254147398978af3a322328a51d3c0",
+    "scripts/audit_literature.py": "23270f7eda34a7bc3dc300f23123418605eb08dea6947b7121a512641495eea8",
+    "scripts/build_manifest.py": "57b1f473db0851d748f3ed3593bfb8ac6518d1ed3f5a89af93dca60719fa9127",
+    "scripts/prove_theorem_1.py": "a1c76050435910367bd7561e09da76ddae8bb8c5af73b59fe7ac92e3d661dc2c",
+    "scripts/prove_theorem_2.py": "130ecae5491af1a0dacf25f2ed2129201904a5b6ac014063998110257872d15e",
+    "scripts/prove_theorem_3.py": "6b255c0f7bdffa0a62653cb39b5c5cd408f067b315f09b97c2c51b45340d204d",
+    "scripts/prove_theorem_4.py": "384464c73b5d1921481f625fe945aa914e281189201c471c9eba4d529d915ffa",
+    "scripts/prove_theorem_5.py": "419aea4dcbe1ae37c17abf24eb69489ae12ec79287ffb05278a371a713284d9e",
+    "scripts/tamper_tests.py": "51e157f89cb3a60e2fbbe87b91be07b67d9f3aa5de7db11cdb5a0272ea819230",
+    "src/crosscheck_hs.cpp": "93979c6e6bba8822ecbd4e66b0a028f742053f26a7062e12ff30bea218d109a5",
+    "trace/events.jsonl": "96841f980cdbc363e7e4495746265d7992951fcf92b3ac1a14c2e29251f1ab07",
+    "verify.sh": "43aabc10fb3aacce514df42b670a6e37c6dc89c2499f97981bb43a5a546f6cc5"
+  },
+  "schema": "pc-manifest/1"
+}

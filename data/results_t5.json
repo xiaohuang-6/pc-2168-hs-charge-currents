@@ -1,0 +1,92 @@
+{
+  "su3_haldane_shastry": [
+    {
+      "L": 4,
+      "charges": [
+        2,
+        3,
+        4
+      ],
+      "dim": 81,
+      "max_comm_rel": 4.165776864607151e-17
+    },
+    {
+      "L": 5,
+      "charges": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "dim": 243,
+      "max_comm_rel": 3.826427808687408e-17
+    }
+  ],
+  "theorem": "T5_xxx_contrast_and_su3_universality",
+  "xxx_nonconservation": [
+    {
+      "L": 6,
+      "continuity_err": 0.0,
+      "diag_res_span_1_H_Q4": 0.3229697140810304,
+      "diag_res_span_1_H_Q4_Q6": null,
+      "dim": 20,
+      "max_diag_gauge_shift": 4.2251945021134675e-13,
+      "n_down": 3,
+      "rel_comm_J3": 0.04267895997763199,
+      "rel_comm_Q3": 0.0,
+      "rel_comm_Q4": 0.0,
+      "rel_comm_t037": 2.0998194026824722e-17
+    },
+    {
+      "L": 7,
+      "continuity_err": 0.0,
+      "diag_res_span_1_H_Q4": 0.2721863084741495,
+      "diag_res_span_1_H_Q4_Q6": null,
+      "dim": 35,
+      "max_diag_gauge_shift": 5.76401763221304e-13,
+      "n_down": 3,
+      "rel_comm_J3": 0.02565954265793843,
+      "rel_comm_Q3": 0.0,
+      "rel_comm_Q4": 0.0,
+      "rel_comm_t037": 2.0432542280522812e-17
+    },
+    {
+      "L": 8,
+      "continuity_err": 0.0,
+      "diag_res_span_1_H_Q4": 0.23272726084727088,
+      "diag_res_span_1_H_Q4_Q6": 0.22640156113099835,
+      "dim": 56,
+      "max_diag_gauge_shift": 6.520061472681076e-13,
+      "n_down": 3,
+      "rel_comm_J3": 0.015330284613208397,
+      "rel_comm_Q3": 0.0,
+      "rel_comm_Q4": 0.0,
+      "rel_comm_t037": 1.6178881784432423e-17
+    }
+  ],
+  "yangian_q1_summability": {
+    "note": "Lambda^z density converges in L^2 (HS) norm, not operator norm; its pair-dipole moment diverges as sum_r 1.",
+    "partials": [
+      {
+        "R": 10,
+        "hs2_limit": 0.4112335167120566,
+        "hs2_sum": 0.3874419327916352,
+        "op_sum": 2.9289682539682538
+      },
+      {
+        "R": 100,
+        "hs2_limit": 0.4112335167120566,
+        "hs2_sum": 0.40874597504622323,
+        "op_sum": 5.187377517639621
+      },
+      {
+        "R": 1000,
+        "hs2_limit": 0.4112335167120566,
+        "hs2_sum": 0.4109836416703899,
+        "op_sum": 7.485470860550345
+      }
+    ],
+    "q1_hs2_exact": 0.4112335167120566,
+    "q1_op_norm_diverges": true
+  }
+}
